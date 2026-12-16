@@ -94,7 +94,7 @@ function FoodList() {
     return (
       <div className="text-center my-5 py-5">
         <Spinner animation="border" variant="warning" />
-        <p className="mt-3 text-muted">Đang tải thực đơn FastFood...</p>
+        <p className="mt-3 text-muted">Đang tải danh sách hoa quả KhanhFruit...</p>
       </div>
     );
   }
@@ -102,7 +102,7 @@ function FoodList() {
   return (
     <div>
       <h3 className="fw-bold mb-4 border-start border-4 border-warning ps-2">
-        🍽️ Thực Đơn Món Ăn
+        🍓 Danh Sách Hoa Quả Tươi
       </h3>
 
       {error && <Alert variant="danger">{error}</Alert>}

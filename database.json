@@ -414,10 +414,79 @@
       "couponCode": null,
       "total": 249000,
       "paymentMethod": "CASH",
-      "paymentStatus": "UNPAID",
-      "status": "DELIVERING",
+      "paymentStatus": "PAID",
+      "status": "PENDING",
       "note": null,
       "createdAt": "2026-12-16T17:34:45.630Z"
+    },
+    {
+      "id": "ORD868788",
+      "orderType": "ONLINE",
+      "customerType": "REGISTERED",
+      "userId": "U001",
+      "fulfillmentType": "DELIVERY",
+      "customerInfo": {
+        "name": "Nguyen Van An",
+        "phone": "0901234567",
+        "address": "12 Nguyen Trai, Ha Noi"
+      },
+      "items": [
+        {
+          "foodId": "F003",
+          "foodName": "Burger Bò Hai Tầng",
+          "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433a?w=800",
+          "quantity": 1,
+          "price": 89000
+        },
+        {
+          "foodId": "F004",
+          "foodName": "Pizza Hải Sản",
+          "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=800",
+          "quantity": 1,
+          "price": 129000
+        }
+      ],
+      "subtotal": 218000,
+      "deliveryFee": 0,
+      "discount": 0,
+      "couponCode": null,
+      "total": 218000,
+      "paymentMethod": "BANK_TRANSFER",
+      "paymentStatus": "PAID",
+      "status": "DELIVERING",
+      "note": null,
+      "createdAt": "2026-12-16T20:11:08.788Z"
+    },
+    {
+      "id": "ORD901699",
+      "orderType": "ONLINE",
+      "customerType": "REGISTERED",
+      "userId": "U001",
+      "fulfillmentType": "DELIVERY",
+      "customerInfo": {
+        "name": "Nguyen Van An",
+        "phone": "0901234567",
+        "address": "12 Nguyen Trai, Ha Noi"
+      },
+      "items": [
+        {
+          "foodId": "F001",
+          "foodName": "Xoài Cát Hòa Lộc (1kg)",
+          "image": "https://images.unsplash.com/photo-1553279768-865429fa0078?w=800",
+          "quantity": 1,
+          "price": 65000
+        }
+      ],
+      "subtotal": 65000,
+      "deliveryFee": 15000,
+      "discount": 0,
+      "couponCode": null,
+      "total": 80000,
+      "paymentMethod": "BANK_TRANSFER",
+      "paymentStatus": "PAID",
+      "status": "DELIVERING",
+      "note": null,
+      "createdAt": "2026-12-16T20:11:41.699Z"
     }
   ],
   "reviews": [

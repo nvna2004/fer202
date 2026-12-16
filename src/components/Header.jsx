@@ -30,7 +30,7 @@ function Header() {
               Trang chủ
             </Nav.Link>
             <Nav.Link as={NavLink} to="/foods">
-              Thực đơn
+              Hoa quả
             </Nav.Link>
             <Nav.Link as={NavLink} to="/orders">
               Tra cứu đơn hàng
@@ -44,7 +44,7 @@ function Header() {
                 </NavDropdown.Item>
                 <NavDropdown.Divider />
                 <NavDropdown.Item as={Link} to="/admin/foods">
-                  🍔 Quản lý món ăn
+                  🍓 Quản lý sản phẩm
                 </NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/admin/categories">
                   📁 Quản lý danh mục

@@ -154,9 +154,9 @@ function Cart() {
       <div className="text-center py-5">
         <div style={{ fontSize: '4rem' }}>🛒</div>
         <h4 className="fw-bold mt-3">Giỏ hàng của bạn đang trống</h4>
-        <p className="text-muted">Hãy chọn những món ăn ngon miệng từ thực đơn của FastFood nhé!</p>
+        <p className="text-muted">Hãy chọn những loại hoa quả tươi ngon từ cửa hàng KhanhFruit nhé!</p>
         <Link to="/foods" className="btn btn-warning fw-bold px-4 py-2 mt-2">
-          Xem Thực Đơn Ngay
+          Xem Sản Phẩm Ngay
         </Link>
       </div>
     );
@@ -368,7 +368,7 @@ function Cart() {
                 <InputGroup>
                   <Form.Control
                     type="text"
-                    placeholder="VD: WELCOME10, FASTFOOD20"
+                    placeholder="VD: WELCOME10, FRESHFRUIT20"
                     value={couponInput}
                     onChange={(e) => setCouponInput(e.target.value)}
                     disabled={!!appliedCoupon}
