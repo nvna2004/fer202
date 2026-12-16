@@ -2,47 +2,47 @@
   "categories": [
     {
       "id": "C01",
-      "name": "Burger",
-      "description": "Các loại burger"
+      "name": "Trái cây Việt Nam",
+      "description": "Trái cây tươi ngon đặc sản các vùng miền Việt Nam"
     },
     {
       "id": "C02",
-      "name": "Pizza",
-      "description": "Các loại pizza"
+      "name": "Trái cây nhập khẩu",
+      "description": "Trái cây cao cấp nhập khẩu từ Mỹ, Úc, Hàn Quốc"
     },
     {
       "id": "C03",
-      "name": "Gà rán",
-      "description": "Gà rán và gà chiên"
+      "name": "Cam, Quýt & Bưởi",
+      "description": "Các loại trái cây họ cam quýt giàu vitamin C"
     },
     {
       "id": "C04",
-      "name": "Mì Ý",
-      "description": "Các loại mì Ý"
+      "name": "Dưa & Xoài",
+      "description": "Dưa hấu, dưa lưới và xoài chín ngọt"
     },
     {
       "id": "C05",
-      "name": "Đồ ăn nhẹ",
-      "description": "Khoai tây chiên và đồ ăn nhẹ"
+      "name": "Quả mọng",
+      "description": "Dâu tây, việt quất và các loại quả mọng tươi"
     },
     {
       "id": "C06",
-      "name": "Đồ uống",
-      "description": "Nước ngọt và trà"
+      "name": "Nước ép & Sinh tố",
+      "description": "Nước ép trái cây nguyên chất và sinh tố tươi mát"
     },
     {
       "id": "C07",
-      "name": "Tráng miệng",
-      "description": "Kem và món tráng miệng"
+      "name": "Giỏ quà trái cây",
+      "description": "Giỏ quà trái cây sang trọng dùng để biếu tặng"
     }
   ],
   "foods": [
     {
       "id": "F001",
-      "name": "Burger Bò Phô Mai",
-      "description": "Burger bò nướng với phô mai cheddar và rau tươi",
-      "price": 59000,
-      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800",
+      "name": "Xoài Cát Hòa Lộc (1kg)",
+      "description": "Xoài Cát Hòa Lộc chín cây, thịt dày, thơm ngọt đậm đà",
+      "price": 65000,
+      "image": "https://images.unsplash.com/photo-1553279768-865429fa0078?w=800",
       "categoryId": "C01",
       "quantity": 50,
       "isAvailable": true,
@@ -50,10 +50,10 @@
     },
     {
       "id": "F002",
-      "name": "Burger Gà Giòn",
-      "description": "Burger gà chiên giòn với sốt mayonnaise",
-      "price": 49000,
-      "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=800",
+      "name": "Vải Thiều Lục Ngạn (1kg)",
+      "description": "Vải thiều tươi hái tại vườn, cùi dày, hạt nhỏ, ngọt thanh",
+      "price": 45000,
+      "image": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=800",
       "categoryId": "C01",
       "quantity": 40,
       "isAvailable": true,
@@ -61,21 +61,21 @@
     },
     {
       "id": "F003",
-      "name": "Burger Bò Hai Tầng",
-      "description": "Burger hai lớp bò nướng cùng phô mai và sốt BBQ",
-      "price": 89000,
-      "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433a?w=800",
-      "categoryId": "C01",
-      "quantity": 25,
+      "name": "Táo Envy Mỹ (1kg)",
+      "description": "Táo Envy nhập khẩu Mỹ giòn tan, vị ngọt đậm và hương thơm dịu",
+      "price": 129000,
+      "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=800",
+      "categoryId": "C02",
+      "quantity": 30,
       "isAvailable": true,
       "isFeatured": true
     },
     {
       "id": "F004",
-      "name": "Pizza Hải Sản",
-      "description": "Pizza tôm, mực, phô mai mozzarella",
-      "price": 129000,
-      "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=800",
+      "name": "Nho Mẫu Đơn Hàn Quốc (700g)",
+      "description": "Nho xanh không hạt trái to, giòn ngọt với hương sữa đặc trưng",
+      "price": 249000,
+      "image": "https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=800",
       "categoryId": "C02",
       "quantity": 20,
       "isAvailable": true,
@@ -83,10 +83,10 @@
     },
     {
       "id": "F005",
-      "name": "Pizza Pepperoni",
-      "description": "Pizza pepperoni với phô mai và sốt cà chua",
-      "price": 109000,
-      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=800",
+      "name": "Cherry Đỏ Úc (500g)",
+      "description": "Cherry đỏ tươi mọng nước, giòn ngọt tự nhiên, giàu chất chống oxy hóa",
+      "price": 289000,
+      "image": "https://images.unsplash.com/photo-1528821128474-27f963b062bf?w=800",
       "categoryId": "C02",
       "quantity": 18,
       "isAvailable": true,
@@ -94,32 +94,32 @@
     },
     {
       "id": "F006",
-      "name": "Gà Rán 2 Miếng",
-      "description": "Hai miếng gà rán giòn với gia vị đặc biệt",
-      "price": 55000,
-      "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=800",
+      "name": "Cam Sành Vĩnh Long (1kg)",
+      "description": "Cam sành tươi mọng nước, vị ngọt thanh, bổ sung vitamin C mỗi ngày",
+      "price": 39000,
+      "image": "https://images.unsplash.com/photo-1547514701-42782101795e?w=800",
       "categoryId": "C03",
-      "quantity": 35,
+      "quantity": 60,
       "isAvailable": true,
       "isFeatured": true
     },
     {
       "id": "F007",
-      "name": "Gà Rán 4 Miếng",
-      "description": "Bốn miếng gà rán dành cho nhóm bạn",
-      "price": 99000,
-      "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=800",
+      "name": "Bưởi Da Xanh Bến Tre (1 quả)",
+      "description": "Bưởi da xanh ruột hồng, tép giòn ráo nước, ngọt dịu không hạt",
+      "price": 65000,
+      "image": "https://images.unsplash.com/photo-1577234286642-fc512a5f8f11?w=800",
       "categoryId": "C03",
-      "quantity": 20,
+      "quantity": 25,
       "isAvailable": true,
       "isFeatured": false
     },
     {
       "id": "F008",
-      "name": "Mì Ý Sốt Bò Bằm",
-      "description": "Mì Ý sốt cà chua bò bằm và phô mai",
-      "price": 69000,
-      "image": "https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?w=800",
+      "name": "Dưa Lưới Nhật Bản (1.5kg)",
+      "description": "Dưa lưới ruột cam thơm lừng, vị ngọt mát thanh khiết",
+      "price": 115000,
+      "image": "https://images.unsplash.com/photo-1571575173700-afb9492e6a50?w=800",
       "categoryId": "C04",
       "quantity": 30,
       "isAvailable": true,
@@ -127,32 +127,32 @@
     },
     {
       "id": "F009",
-      "name": "Khoai Tây Chiên",
-      "description": "Khoai tây chiên vàng giòn",
-      "price": 29000,
-      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800",
-      "categoryId": "C05",
-      "quantity": 60,
+      "name": "Dưa Hấu Không Hạt (2kg)",
+      "description": "Dưa hấu ruột đỏ tươi, giòn ngọt, giải nhiệt tuyệt vời",
+      "price": 35000,
+      "image": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=800",
+      "categoryId": "C04",
+      "quantity": 45,
       "isAvailable": true,
       "isFeatured": false
     },
     {
       "id": "F010",
-      "name": "Phô Mai Que",
-      "description": "Phô mai que chiên giòn, gồm 5 chiếc",
-      "price": 39000,
-      "image": "https://images.unsplash.com/photo-1531749668029-2db88e4276c7?w=800",
+      "name": "Dâu Tây Đà Lạt (500g)",
+      "description": "Dâu tây tươi hái trong ngày tại Đà Lạt, trái đỏ mọng, chua ngọt hài hòa",
+      "price": 95000,
+      "image": "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=800",
       "categoryId": "C05",
-      "quantity": 40,
+      "quantity": 35,
       "isAvailable": true,
       "isFeatured": false
     },
     {
       "id": "F011",
-      "name": "Coca-Cola",
-      "description": "Nước ngọt có ga",
-      "price": 18000,
-      "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=800",
+      "name": "Nước Ép Cam Tươi (350ml)",
+      "description": "Nước ép cam nguyên chất 100%, không đường, ép lạnh giữ trọn dưỡng chất",
+      "price": 30000,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=800",
       "categoryId": "C06",
       "quantity": 100,
       "isAvailable": true,
@@ -160,10 +160,10 @@
     },
     {
       "id": "F012",
-      "name": "Trà Đào",
-      "description": "Trà đào thanh mát với đào ngâm",
-      "price": 25000,
-      "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800",
+      "name": "Sinh Tố Dâu Tây Sữa Chua (400ml)",
+      "description": "Sinh tố dâu tây Đà Lạt xay cùng sữa chua mát lạnh, thơm ngon bổ dưỡng",
+      "price": 38000,
+      "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=800",
       "categoryId": "C06",
       "quantity": 50,
       "isAvailable": true,
@@ -171,12 +171,12 @@
     },
     {
       "id": "F013",
-      "name": "Kem Vani",
-      "description": "Kem vani mềm mịn, vị ngọt dịu",
-      "price": 22000,
-      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800",
+      "name": "Giỏ Quà Trái Cây Sum Vầy",
+      "description": "Giỏ quà sang trọng gồm táo Envy, nho mẫu đơn, cam vàng và lê Hàn Quốc",
+      "price": 450000,
+      "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=800",
       "categoryId": "C07",
-      "quantity": 30,
+      "quantity": 15,
       "isAvailable": true,
       "isFeatured": false
     }
@@ -188,9 +188,8 @@
       "email": "admin@fastfood.com",
       "phone": "0988888888",
       "password": "hashed_password",
-      "address": "FastFood Headquarter, Ha Noi",
+      "address": "FreshFruit Headquarter, Ha Noi",
       "role": "ADMIN",
-      "points": 0,
       "createdAt": "2026-10-01T00:00:00.000Z"
     },
     {
@@ -201,7 +200,6 @@
       "password": "hashed_password",
       "address": "12 Nguyen Trai, Ha Noi",
       "role": "CUSTOMER",
-      "points": 136,
       "createdAt": "2026-10-10T08:00:00.000Z"
     },
     {
@@ -212,7 +210,6 @@
       "password": "hashed_password",
       "address": "25 Cau Giay, Ha Noi",
       "role": "CUSTOMER",
-      "points": 80,
       "createdAt": "2026-10-12T09:30:00.000Z"
     }
   ],
@@ -220,7 +217,7 @@
     {
       "id": "CP01",
       "code": "WELCOME10",
-      "description": "Giảm 10% cho đơn hàng từ 100.000đ",
+      "description": "Giảm 10% cho đơn hàng hoa quả từ 100.000đ",
       "discountType": "percent",
       "discountValue": 10,
       "minOrderValue": 100000,
@@ -230,8 +227,8 @@
     },
     {
       "id": "CP02",
-      "code": "FASTFOOD20",
-      "description": "Giảm 20.000đ cho đơn hàng từ 150.000đ",
+      "code": "FRESHFRUIT20",
+      "description": "Giảm 20.000đ cho đơn hàng hoa quả từ 150.000đ",
       "discountType": "fixed",
       "discountValue": 20000,
       "minOrderValue": 150000,
@@ -255,24 +252,26 @@
       "items": [
         {
           "foodId": "F001",
+          "foodName": "Xoài Cát Hòa Lộc (1kg)",
           "quantity": 2,
-          "price": 59000
+          "price": 65000
         },
         {
           "foodId": "F009",
+          "foodName": "Dưa Hấu Không Hạt (2kg)",
           "quantity": 1,
-          "price": 29000
+          "price": 35000
         }
       ],
-      "subtotal": 147000,
-      "deliveryFee": 15000,
+      "subtotal": 165000,
+      "deliveryFee": 0,
       "discount": 0,
       "couponCode": null,
-      "total": 162000,
+      "total": 165000,
       "paymentMethod": "CASH",
       "paymentStatus": "UNPAID",
       "status": "DELIVERING",
-      "note": "Giao trước sảnh toà nhà giúp mình",
+      "note": "Chọn giúp mình quả chín vừa, ngọt nhé",
       "createdAt": "2026-10-18T11:30:00.000Z"
     },
     {
@@ -289,20 +288,22 @@
       "items": [
         {
           "foodId": "F004",
+          "foodName": "Nho Mẫu Đơn Hàn Quốc (700g)",
           "quantity": 1,
-          "price": 129000
+          "price": 249000
         },
         {
           "foodId": "F011",
+          "foodName": "Nước Ép Cam Tươi (350ml)",
           "quantity": 2,
-          "price": 18000
+          "price": 30000
         }
       ],
-      "subtotal": 165000,
+      "subtotal": 309000,
       "deliveryFee": 0,
       "discount": 20000,
-      "couponCode": "FASTFOOD20",
-      "total": 145000,
+      "couponCode": "FRESHFRUIT20",
+      "total": 289000,
       "paymentMethod": "BANK_TRANSFER",
       "paymentStatus": "PAID",
       "status": "DELIVERED",
@@ -322,30 +323,33 @@
       },
       "items": [
         {
-          "foodId": "F001",
+          "foodId": "F003",
+          "foodName": "Táo Envy Mỹ (1kg)",
           "quantity": 1,
-          "price": 59000
+          "price": 129000
         },
         {
           "foodId": "F006",
+          "foodName": "Cam Sành Vĩnh Long (1kg)",
           "quantity": 1,
-          "price": 55000
+          "price": 39000
         },
         {
           "foodId": "F012",
+          "foodName": "Sinh Tố Dâu Tây Sữa Chua (400ml)",
           "quantity": 1,
-          "price": 25000
+          "price": 38000
         }
       ],
-      "subtotal": 139000,
-      "deliveryFee": 15000,
+      "subtotal": 206000,
+      "deliveryFee": 0,
       "discount": 0,
       "couponCode": null,
-      "total": 154000,
+      "total": 206000,
       "paymentMethod": "MOMO",
       "paymentStatus": "PAID",
       "status": "DELIVERED",
-      "note": "Cho nhiều tương ớt và tương cà",
+      "note": "Đóng gói cẩn thận giúp mình",
       "createdAt": "2026-10-17T12:00:00.000Z"
     },
     {
@@ -362,20 +366,22 @@
       "items": [
         {
           "foodId": "F001",
+          "foodName": "Xoài Cát Hòa Lộc (1kg)",
           "quantity": 1,
-          "price": 59000
+          "price": 65000
         },
         {
           "foodId": "F008",
+          "foodName": "Dưa Lưới Nhật Bản (1.5kg)",
           "quantity": 1,
-          "price": 69000
+          "price": 115000
         }
       ],
-      "subtotal": 128000,
-      "deliveryFee": 15000,
+      "subtotal": 180000,
+      "deliveryFee": 0,
       "discount": 0,
       "couponCode": null,
-      "total": 143000,
+      "total": 180000,
       "paymentMethod": "CASH",
       "paymentStatus": "PAID",
       "status": "DELIVERED",
@@ -383,38 +389,7 @@
       "createdAt": "2026-10-14T19:00:00.000Z"
     },
     {
-      "id": "ORD955145",
-      "orderType": "ONLINE",
-      "customerType": "GUEST",
-      "userId": null,
-      "fulfillmentType": "DELIVERY",
-      "customerInfo": {
-        "name": "a",
-        "phone": "12",
-        "address": "1"
-      },
-      "items": [
-        {
-          "foodId": "F008",
-          "foodName": "Mì Ý Sốt Bò Bằm",
-          "image": "https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?w=800",
-          "quantity": 1,
-          "price": 69000
-        }
-      ],
-      "subtotal": 69000,
-      "deliveryFee": 15000,
-      "discount": 0,
-      "couponCode": null,
-      "total": 84000,
-      "paymentMethod": "BANK_TRANSFER",
-      "paymentStatus": "PAID",
-      "status": "DELIVERING",
-      "note": "1",
-      "createdAt": "2026-11-10T04:12:35.145Z"
-    },
-    {
-      "id": "ORD208356",
+      "id": "ORD485630",
       "orderType": "ONLINE",
       "customerType": "REGISTERED",
       "userId": "U001",
@@ -426,95 +401,64 @@
       },
       "items": [
         {
-          "foodId": "F001",
-          "foodName": "Burger Bò Phô Mai",
-          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800",
+          "foodId": "F004",
+          "foodName": "Nho Mẫu Đơn Hàn Quốc (700g)",
+          "image": "https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=800",
           "quantity": 1,
-          "price": 59000
-        },
+          "price": 249000
+        }
+      ],
+      "subtotal": 249000,
+      "deliveryFee": 0,
+      "discount": 0,
+      "couponCode": null,
+      "total": 249000,
+      "paymentMethod": "CASH",
+      "paymentStatus": "PAID",
+      "status": "PENDING",
+      "note": null,
+      "createdAt": "2026-12-16T17:34:45.630Z"
+    },
+    {
+      "id": "ORD868788",
+      "orderType": "ONLINE",
+      "customerType": "REGISTERED",
+      "userId": "U001",
+      "fulfillmentType": "DELIVERY",
+      "customerInfo": {
+        "name": "Nguyen Van An",
+        "phone": "0901234567",
+        "address": "12 Nguyen Trai, Ha Noi"
+      },
+      "items": [
         {
           "foodId": "F003",
           "foodName": "Burger Bò Hai Tầng",
           "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433a?w=800",
           "quantity": 1,
           "price": 89000
+        },
+        {
+          "foodId": "F004",
+          "foodName": "Pizza Hải Sản",
+          "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=800",
+          "quantity": 1,
+          "price": 129000
         }
       ],
-      "subtotal": 148000,
-      "deliveryFee": 15000,
+      "subtotal": 218000,
+      "deliveryFee": 0,
       "discount": 0,
       "couponCode": null,
-      "total": 163000,
+      "total": 218000,
       "paymentMethod": "BANK_TRANSFER",
       "paymentStatus": "PAID",
-      "status": "DELIVERED",
-      "note": null,
-      "createdAt": "2026-11-10T04:16:48.356Z"
-    },
-    {
-      "id": "ORD495164",
-      "orderType": "ONLINE",
-      "customerType": "GUEST",
-      "userId": null,
-      "fulfillmentType": "DELIVERY",
-      "customerInfo": {
-        "name": "nguyenx van A",
-        "phone": "123",
-        "address": "số 1"
-      },
-      "items": [
-        {
-          "foodId": "F001",
-          "foodName": "Burger Bò Phô Mai",
-          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800",
-          "quantity": 2,
-          "price": 59000
-        }
-      ],
-      "subtotal": 118000,
-      "deliveryFee": 15000,
-      "discount": 0,
-      "couponCode": null,
-      "total": 133000,
-      "paymentMethod": "CASH",
-      "paymentStatus": "UNPAID",
       "status": "DELIVERING",
       "note": null,
-      "createdAt": "2026-11-10T06:51:35.164Z"
+      "createdAt": "2026-12-16T20:11:08.788Z"
     },
     {
-      "id": "ORD538955",
-      "orderType": "ONLINE",
-      "customerType": "GUEST",
-      "userId": null,
-      "fulfillmentType": "DELIVERY",
-      "customerInfo": {
-        "name": "van b",
-        "phone": "0902",
-        "address": "số 123"
-      },
-      "items": [
-        {
-          "foodId": "F001",
-          "foodName": "Burger Bò Phô Mai",
-          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800",
-          "quantity": 1,
-          "price": 59000
-        }
-      ],
-      "subtotal": 59000,
-      "deliveryFee": 15000,
-      "discount": 0,
-      "couponCode": null,
-      "total": 74000,
-      "paymentMethod": "CASH",
-      "paymentStatus": "UNPAID",
-      "status": "DELIVERING",
-      "note": null,
-      "createdAt": "2026-11-10T06:52:18.956Z"
-    },
-    {
-      "id": "ORD591323",
+      "id": "ORD901699",
       "orderType": "ONLINE",
       "customerType": "REGISTERED",
       "userId": "U001",
@@ -526,23 +470,23 @@
       },
       "items": [
         {
-          "foodId": "F006",
-          "foodName": "Gà Rán 2 Miếng",
-          "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=800",
+          "foodId": "F001",
+          "foodName": "Xoài Cát Hòa Lộc (1kg)",
+          "image": "https://images.unsplash.com/photo-1553279768-865429fa0078?w=800",
           "quantity": 1,
-          "price": 55000
+          "price": 65000
         }
       ],
-      "subtotal": 55000,
+      "subtotal": 65000,
       "deliveryFee": 15000,
       "discount": 0,
       "couponCode": null,
-      "total": 70000,
-      "paymentMethod": "CASH",
-      "paymentStatus": "UNPAID",
+      "total": 80000,
+      "paymentMethod": "BANK_TRANSFER",
+      "paymentStatus": "PAID",
       "status": "DELIVERING",
       "note": null,
-      "createdAt": "2026-11-10T06:53:11.323Z"
+      "createdAt": "2026-12-16T20:11:41.699Z"
     }
   ],
   "reviews": [
@@ -553,7 +497,7 @@
       "userId": "U001",
       "userName": "Nguyen Van An",
       "rating": 5,
-      "comment": "Pizza hải sản rất nhiều tôm mực, phô mai dẻo thơm, bánh nóng giòn!",
+      "comment": "Nho mẫu đơn trái to giòn ngọt, không bị dập nát chút nào, rất hài lòng!",
       "createdAt": "2026-10-16T19:00:00.000Z"
     },
     {
@@ -563,17 +507,17 @@
       "userId": "U001",
       "userName": "Nguyen Van An",
       "rating": 4,
-      "comment": "Coca mát lạnh, giao hàng nhanh chóng.",
+      "comment": "Nước ép cam tươi mát, vị ngọt tự nhiên, giao hàng nhanh.",
       "createdAt": "2026-10-16T19:02:00.000Z"
     },
     {
       "id": "REV003",
       "orderId": "ORD003",
-      "foodId": "F001",
+      "foodId": "F003",
       "userId": "U002",
       "userName": "Tran Thi Bich",
       "rating": 5,
-      "comment": "Burger bò nướng đậm vị, rau xà lách tươi xanh không bị nát, 5 sao!",
+      "comment": "Táo Envy Mỹ giòn rụm, thơm ngọt đậm vị, 5 sao!",
       "createdAt": "2026-10-17T13:10:00.000Z"
     },
     {
@@ -583,7 +527,7 @@
       "userId": "U002",
       "userName": "Tran Thi Bich",
       "rating": 4,
-      "comment": "Gà rán vỏ giòn rụm, thịt bên trong mềm mọng không bị khô.",
+      "comment": "Cam sành rất mọng nước và ngọt, vắt được nhiều nước.",
       "createdAt": "2026-10-17T13:15:00.000Z"
     },
     {
@@ -592,8 +536,8 @@
       "foodId": "F001",
       "userId": "U001",
       "userName": "Nguyen Van An",
-      "rating": 4,
-      "comment": "Thịt bò ướp vừa ăn, phô mai béo ngậy, lần sau sẽ ủng hộ tiếp.",
+      "rating": 5,
+      "comment": "Xoài Cát Hòa Lộc chín tới rất thơm và ngọt lịm, lần sau sẽ đặt tiếp.",
       "createdAt": "2026-10-14T20:00:00.000Z"
     },
     {
@@ -603,12 +547,47 @@
       "userId": "U001",
       "userName": "Nguyen Van An",
       "rating": 5,
-      "comment": "Mì Ý sốt bò bằm đậm đà, sợi mì dai ngon chuẩn vị.",
+      "comment": "Dưa lưới ruột cam giòn ngọt mát, cả nhà đều khen ngon.",
       "createdAt": "2026-10-14T20:05:00.000Z"
     }
   ],
+  "messages": [
+    {
+      "id": "MSG001",
+      "conversationId": "U001",
+      "customerName": "Nguyen Van An",
+      "customerEmail": "an@example.com",
+      "senderId": "U001",
+      "senderName": "Nguyen Van An",
+      "senderRole": "CUSTOMER",
+      "content": "Shop ơi, xoài Cát Hòa Lộc hôm nay có hàng mới về không ạ?",
+      "createdAt": "2026-12-16T10:00:00.000Z"
+    },
+    {
+      "id": "MSG002",
+      "conversationId": "U001",
+      "customerName": "Nguyen Van An",
+      "customerEmail": "an@example.com",
+      "senderId": "U000",
+      "senderName": "Admin Manager",
+      "senderRole": "ADMIN",
+      "content": "Chào bạn An! Xoài Cát Hòa Lộc mới về sáng nay, quả chín cây rất thơm ngọt ạ.",
+      "createdAt": "2026-12-16T10:02:00.000Z"
+    },
+    {
+      "id": "MSG1797443243145",
+      "conversationId": "U001",
+      "customerName": "Nguyen Van An",
+      "customerEmail": "an@example.com",
+      "senderId": "U001",
+      "senderName": "Nguyen Van An",
+      "senderRole": "CUSTOMER",
+      "content": "hello",
+      "createdAt": "2026-12-16T17:47:23.145Z"
+    }
+  ],
   "shopInfo": {
-    "name": "FastFood",
+    "name": "KhanhFruit",
     "deliveryFee": 15000,
     "freeDeliveryThreshold": 150000,
     "estimatedDeliveryMinutes": {

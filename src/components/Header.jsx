@@ -19,7 +19,7 @@ function Header() {
     <Navbar bg="dark" variant="dark" expand="lg" sticky="top" className="mb-4 shadow-sm py-2">
       <Container>
         <Navbar.Brand as={Link} to="/" className="fw-bold fs-4 text-warning d-flex align-items-center">
-          <span className="me-2">🍔</span> FastFood
+          <span className="me-2">🍓</span> KhanhFruit
         </Navbar.Brand>
 
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
@@ -30,7 +30,7 @@ function Header() {
               Trang chủ
             </Nav.Link>
             <Nav.Link as={NavLink} to="/foods">
-              Thực đơn
+              Hoa quả
             </Nav.Link>
             <Nav.Link as={NavLink} to="/orders">
               Tra cứu đơn hàng
@@ -44,7 +44,7 @@ function Header() {
                 </NavDropdown.Item>
                 <NavDropdown.Divider />
                 <NavDropdown.Item as={Link} to="/admin/foods">
-                  🍔 Quản lý món ăn
+                  🍓 Quản lý sản phẩm
                 </NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/admin/categories">
                   📁 Quản lý danh mục
@@ -52,6 +52,9 @@ function Header() {
                 <NavDropdown.Divider />
                 <NavDropdown.Item as={Link} to="/admin/orders">
                   📦 Quản lý tất cả đơn hàng
+                </NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/admin/chat">
+                  💬 Tin nhắn khách hàng
                 </NavDropdown.Item>
               </NavDropdown>
             )}
@@ -86,6 +89,12 @@ function Header() {
                   ✉️ {user.email}
                 </NavDropdown.ItemText>
                 <NavDropdown.Divider />
+                <NavDropdown.Item as={Link} to="/profile">
+                  👤 Chỉnh sửa hồ sơ
+                </NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/change-password">
+                  🔒 Đổi mật khẩu
+                </NavDropdown.Item>
                 
                 {/* Phân biệt rõ menu cho Admin và Khách hàng */}
                 {isAdmin ? (
@@ -95,6 +104,9 @@ function Header() {
                     </NavDropdown.Item>
                     <NavDropdown.Item as={Link} to="/admin/orders">
                       📦 Quản lý tất cả đơn hàng (Admin)
+                    </NavDropdown.Item>
+                    <NavDropdown.Item as={Link} to="/admin/chat">
+                      💬 Tin nhắn khách hàng
                     </NavDropdown.Item>
                   </>
                 ) : (

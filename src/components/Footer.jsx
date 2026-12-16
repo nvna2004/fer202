@@ -8,15 +8,15 @@ function Footer() {
       <Container>
         <Row className="gy-4">
           <Col md={4}>
-            <h5 className="text-warning fw-bold mb-3">🍔 FastFood Restaurant</h5>
+            <h5 className="text-warning fw-bold mb-3">🍓 KhanhFruit Shop</h5>
             <p className="text-muted small">
-              Thưởng thức hương vị đồ ăn nhanh tuyệt hảo, phục vụ nhanh chóng và tiện lợi. 
-              Cam kết nguyên liệu tươi sạch, an toàn vệ sinh thực phẩm 100%.
+              Thưởng thức hương vị hoa quả tươi ngon tuyển chọn mỗi ngày, giao hàng nhanh chóng và tiện lợi. 
+              Cam kết trái cây sạch, nguồn gốc rõ ràng 100%.
             </p>
             <div className="small text-secondary">
-              <p className="mb-1">📍 Địa chỉ: FastFood Headquarter, Hà Nội</p>
+              <p className="mb-1">📍 Địa chỉ: KhanhFruit Headquarter, Hà Nội</p>
               <p className="mb-1">📞 Hotline: 1900 6868</p>
-              <p className="mb-0">✉️ Email: contact@fastfood.com</p>
+              <p className="mb-0">✉️ Email: contact@khanhfruit.com</p>
             </div>
           </Col>
 
@@ -27,7 +27,7 @@ function Footer() {
                 <Link to="/" className="text-decoration-none text-secondary hover-warning">Trang chủ</Link>
               </li>
               <li className="mb-2">
-                <Link to="/foods" className="text-decoration-none text-secondary hover-warning">Thực đơn phong phú</Link>
+                <Link to="/foods" className="text-decoration-none text-secondary hover-warning">Sản phẩm hoa quả</Link>
               </li>
               <li className="mb-2">
                 <Link to="/orders" className="text-decoration-none text-secondary hover-warning">Kiểm tra đơn hàng</Link>
@@ -53,7 +53,7 @@ function Footer() {
         </Row>
         <hr className="my-3 border-secondary" />
         <div className="text-center small text-muted">
-          &copy; {new Date().getFullYear()} FastFood Delivery System - FER202 Project. All rights reserved.
+          &copy; {new Date().getFullYear()} KhanhFruit Delivery System - FER202 Project. All rights reserved.
         </div>
       </Container>
     </footer>

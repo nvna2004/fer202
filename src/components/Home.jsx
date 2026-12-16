@@ -45,7 +45,7 @@ function Home() {
     return (
       <div className="text-center my-5 py-5">
         <Spinner animation="border" variant="warning" role="status" />
-        <p className="mt-3 text-muted">Đang tải dữ liệu thực đơn FastFood...</p>
+        <p className="mt-3 text-muted">Đang tải dữ liệu trái cây tươi KhanhFruit...</p>
       </div>
     );
   }
@@ -58,22 +58,22 @@ function Home() {
       <div 
         className="p-5 mb-5 rounded-4 text-white text-center shadow-lg position-relative overflow-hidden" 
         style={{ 
-          background: 'linear-gradient(135deg, #ff512f 0%, #dd2476 100%)',
-          boxShadow: '0 10px 30px rgba(221, 36, 118, 0.3)'
+          background: 'linear-gradient(135deg, #11998e 0%, #38ef7d 100%)',
+          boxShadow: '0 10px 30px rgba(17, 153, 142, 0.3)'
         }}
       >
         <div className="py-4 position-relative" style={{ zIndex: 1 }}>
-          <h1 className="display-4 fw-bolder mb-3">🍔 Hương Vị Đồ Ăn Nhanh Đỉnh Cao</h1>
+          <h1 className="display-4 fw-bolder mb-3">🍓 Trái Cây Tươi Ngon Chuẩn Vị Tự Nhiên</h1>
           <p className="lead fs-5 mb-4 max-w-75 mx-auto" style={{ maxWidth: '650px' }}>
-            Thưởng thức burger hảo hạng, pizza thơm lừng, gà rán giòn rụm và đồ uống mát lạnh. 
-            Giao siêu tốc chỉ từ 25 phút!
+            Tuyển chọn hoa quả Việt Nam đặc sản, trái cây nhập khẩu cao cấp, nước ép nguyên chất và giỏ quà sang trọng. 
+            Giao tươi tận nơi chỉ từ 25 phút!
           </p>
           <div className="d-flex justify-content-center gap-3">
             <Link to="/foods" className="btn btn-warning btn-lg fw-bold px-4 shadow">
-              Khám Phá Thực Đơn
+              Khám Phá Cửa Hàng
             </Link>
             <a href="#featured" className="btn btn-outline-light btn-lg fw-bold px-4">
-              Món Ăn Nổi Bật
+              Trái Cây Nổi Bật
             </a>
           </div>
         </div>
@@ -82,7 +82,7 @@ function Home() {
       {/* Danh mục nhanh */}
       <div className="mb-5">
         <h4 className="fw-bold mb-3 border-start border-4 border-warning ps-2">
-          Danh Mục Món Ăn
+          Danh Mục Hoa Quả
         </h4>
         <Row className="g-3">
           {categories.map((cat) => (
@@ -105,24 +105,24 @@ function Home() {
         <div>
           <h5 className="fw-bold text-dark mb-1">🎉 Ưu Đãi Đặt Hàng Hôm Nay!</h5>
           <p className="mb-0 text-secondary">
-            Nhập mã <strong className="text-danger">WELCOME10</strong> giảm 10% hoặc <strong className="text-danger">FASTFOOD20</strong> giảm ngay 20.000đ khi đặt món!
+            Nhập mã <strong className="text-danger">WELCOME10</strong> giảm 10% hoặc <strong className="text-danger">FRESHFRUIT20</strong> giảm ngay 20.000đ khi mua hoa quả!
           </p>
         </div>
         <div className="mt-3 mt-md-0">
           <Link to="/foods" className="btn btn-dark fw-bold">
-            Đặt Món Ngay
+            Mua Ngay
           </Link>
         </div>
       </div>
 
-      {/* Món ăn nổi bật */}
+      {/* Sản phẩm nổi bật */}
       <div id="featured" className="mb-5">
         <div className="d-flex justify-content-between align-items-center mb-4">
           <h4 className="fw-bold mb-0 border-start border-4 border-danger ps-2">
-            ⭐ Món Ăn Nổi Bật Bán Chạy Nhất
+            ⭐ Trái Cây Nổi Bật Bán Chạy Nhất
           </h4>
           <Link to="/foods" className="text-decoration-none fw-bold text-danger">
-            Xem tất cả món &rarr;
+            Xem tất cả sản phẩm &rarr;
           </Link>
         </div>
 
@@ -224,12 +224,12 @@ function Home() {
           <Col md={4}>
             <div className="fs-1">🚀</div>
             <h6 className="fw-bold mt-2">Giao Hàng Siêu Tốc</h6>
-            <p className="text-muted small mb-0">Cam kết giao đồ ăn nóng hổi trong 25 - 45 phút.</p>
+            <p className="text-muted small mb-0">Cam kết giao hoa quả tươi mát trong 25 - 45 phút.</p>
           </Col>
           <Col md={4}>
-            <div className="fs-1">🥗</div>
-            <h6 className="fw-bold mt-2">Nguyên Liệu Tươi Ngon</h6>
-            <p className="text-muted small mb-0">Đảm bảo vệ sinh an toàn thực phẩm chuẩn quy trình.</p>
+            <div className="fs-1">🍎</div>
+            <h6 className="fw-bold mt-2">Trái Cây Tươi Sạch</h6>
+            <p className="text-muted small mb-0">Nguồn gốc rõ ràng, tuyển chọn kỹ lưỡng mỗi ngày.</p>
           </Col>
           <Col md={4}>
             <div className="fs-1">🎁</div>

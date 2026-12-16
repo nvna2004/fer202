@@ -42,9 +42,9 @@ function Login() {
       <Card className="shadow border-0">
         <Card.Body className="p-4">
           <div className="text-center mb-4">
-            <span className="fs-1">🍔</span>
-            <h3 className="fw-bold mt-2">Đăng Nhập FastFood</h3>
-            <p className="text-muted small">Thưởng thức món ngon cùng nhiều ưu đãi hấp dẫn</p>
+            <span className="fs-1">🍓</span>
+            <h3 className="fw-bold mt-2">Đăng Nhập KhanhFruit</h3>
+            <p className="text-muted small">Mua hoa quả tươi ngon cùng nhiều ưu đãi hấp dẫn</p>
           </div>
 
           {error && <Alert variant="danger">{error}</Alert>}
