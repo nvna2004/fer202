@@ -8,7 +8,7 @@ function Footer() {
       <Container>
         <Row className="gy-4">
           <Col md={4}>
-            <h5 className="text-warning fw-bold mb-3">🍔 FastFood Restaurant</h5>
+            <h5 className="text-warning fw-bold mb-3">🍓 KhanhFruit Shop</h5>
             <p className="text-muted small">
               Thưởng thức hương vị đồ ăn nhanh tuyệt hảo, phục vụ nhanh chóng và tiện lợi. 
               Cam kết nguyên liệu tươi sạch, an toàn vệ sinh thực phẩm 100%.

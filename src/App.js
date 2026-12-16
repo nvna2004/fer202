@@ -10,6 +10,8 @@ import Orders from "./components/Orders";
 
 import Login from "./components/Auth/Login";
 import Register from "./components/Auth/Register";
+import Profile from "./components/Auth/Profile";
+import ChangePassword from "./components/Auth/ChangePassword";
 
 import Dashboard from "./components/Admin/Dashboard";
 import ListCategory from "./components/Admin/ListCategory";
@@ -20,6 +22,8 @@ import ListFood from "./components/Admin/ListFood";
 import AddFood from "./components/Admin/AddFood";
 import EditFood from "./components/Admin/EditFood";
 import ListOrders from "./components/Admin/ListOrders";
+import AdminChat from "./components/Admin/AdminChat";
+import ChatWidget from "./components/ChatWidget";
 
 import { CartProvider } from "./context/CartContext";
 import { AuthProvider } from "./context/AuthContext";
@@ -44,6 +48,8 @@ function App() {
                                 {/* Xác thực tài khoản */}
                                 <Route path="/login" element={<Login />} />
                                 <Route path="/register" element={<Register />} />
+                                <Route path="/profile" element={<Profile />} />
+                                <Route path="/change-password" element={<ChangePassword />} />
 
                                 {/* Khu vực Quản trị Admin (Có bảo vệ quyền) */}
                                 <Route path="/admin" element={
@@ -75,9 +81,13 @@ function App() {
                                 <Route path="/admin/orders" element={
                                     <ProtectedRoute><ListOrders /></ProtectedRoute>
                                 } />
+                                <Route path="/admin/chat" element={
+                                    <ProtectedRoute><AdminChat /></ProtectedRoute>
+                                } />
                             </Routes>
                         </Container>
                         <Footer />
+                        <ChatWidget />
                     </div>
                 </BrowserRouter>
             </CartProvider>

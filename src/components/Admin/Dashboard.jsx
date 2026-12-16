@@ -1,8 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Row, Col, Card, Table, Badge, ProgressBar, Spinner, Alert } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
-import { getAllOrders, getAllFoods, getAllCategories } from '../../config/api';
-import axios from 'axios';
+import { getAllOrders, getAllFoods, getAllCategories, getAllUsers } from '../../config/api';
 
 function Dashboard() {
   const [orders, setOrders] = useState([]);
@@ -20,7 +19,7 @@ function Dashboard() {
           getAllOrders(),
           getAllFoods(),
           getAllCategories(),
-          axios.get('http://localhost:9999/users').catch(() => ({ data: [] }))
+          getAllUsers().catch(() => ({ data: [] }))
         ]);
         setOrders(ordRes.data);
         setFoods(foodRes.data);

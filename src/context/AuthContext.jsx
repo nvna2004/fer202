@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
-import axios from 'axios';
+import { getUserByEmail, createUser, updateUser } from '../config/api';
 
 const AuthContext = createContext();
 
@@ -25,7 +25,7 @@ export const AuthProvider = ({ children }) => {
 
     const login = async (email, password) => {
         try {
-            const res = await axios.get(`http://localhost:9999/users?email=${email.trim()}`);
+            const res = await getUserByEmail(email.trim());
             if (res.data.length === 0) {
                 return { success: false, message: 'Email không tồn tại trong hệ thống!' };
             }
@@ -42,7 +42,7 @@ export const AuthProvider = ({ children }) => {
 
     const register = async (userData) => {
         try {
-            const checkRes = await axios.get(`http://localhost:9999/users?email=${userData.email.trim()}`);
+            const checkRes = await getUserByEmail(userData.email.trim());
             if (checkRes.data.length > 0) {
                 return { success: false, message: 'Email này đã được sử dụng!' };
             }
@@ -58,7 +58,7 @@ export const AuthProvider = ({ children }) => {
                 createdAt: new Date().toISOString()
             };
 
-            const res = await axios.post('http://localhost:9999/users', newUser);
+            const res = await createUser(newUser);
             setUser(res.data);
             return { success: true, user: res.data };
         } catch (err) {
@@ -70,12 +70,56 @@ export const AuthProvider = ({ children }) => {
         setUser(null);
     };
 
+    const updateProfile = async (profileData) => {
+        if (!user) {
+            return { success: false, message: 'Bạn chưa đăng nhập!' };
+        }
+        try {
+            const payload = {
+                name: profileData.name.trim(),
+                phone: profileData.phone.trim(),
+                address: profileData.address.trim()
+            };
+            const res = await updateUser(user.id, payload);
+            setUser(res.data);
+            return { success: true, user: res.data };
+        } catch (err) {
+            return { success: false, message: 'Lỗi máy chủ khi cập nhật thông tin!' };
+        }
+    };
+
+    const changePassword = async (currentPassword, newPassword) => {
+        if (!user) {
+            return { success: false, message: 'Bạn chưa đăng nhập!' };
+        }
+        try {
+            const checkRes = await getUserByEmail(user.email);
+            const currentUser = checkRes.data[0] || user;
+
+            if (
+                currentUser.password &&
+                currentUser.password !== 'hashed_password' &&
+                currentUser.password !== currentPassword
+            ) {
+                return { success: false, message: 'Mật khẩu cũ không chính xác!' };
+            }
+
+            const res = await updateUser(user.id, { password: newPassword });
+            setUser(res.data);
+            return { success: true, user: res.data };
+        } catch (err) {
+            return { success: false, message: 'Lỗi máy chủ khi đổi mật khẩu!' };
+        }
+    };
+
     return (
         <AuthContext.Provider value={{
             user,
             login,
             register,
             logout,
+            updateProfile,
+            changePassword,
             isAdmin: user?.role === 'ADMIN'
         }}>
             {children}
